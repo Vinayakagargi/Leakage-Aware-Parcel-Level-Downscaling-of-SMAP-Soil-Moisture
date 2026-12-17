@@ -1,0 +1,5 @@
+Configuration,Description,Repetitions,Retrain
+E0,Original mixed reference,1,False
+E1,Exact only,1,True
+E2,Size-matched mixed pool,10,True
+E3,Nonexact excluding June 7,1,True

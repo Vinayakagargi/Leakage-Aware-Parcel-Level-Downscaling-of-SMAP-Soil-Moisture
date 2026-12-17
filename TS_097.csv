@@ -1,0 +1,163 @@
+Property,Population,Scenario,Analysis,N_Records,N_Fields,N_Cells,Pearson_r,Spearman_rho,Status
+Sand_pct,All,Primary all records,Parcel means,500,500,13,0.2608524526295879,0.2562663737885358,OK
+Sand_pct,All,Primary all records,Cell-date centered pooled descriptive,7500,500,13,0.027944448412491,0.0301963087176444,OK
+Sand_pct,All,AOA inside records,Parcel means,498,498,13,0.2906581324710341,0.2816101650659153,OK
+Sand_pct,All,AOA inside records,Cell-date centered pooled descriptive,7164,498,13,0.0337781568537075,0.0346709002621304,OK
+Sand_pct,All,AOA complete inside fields,Parcel means,347,347,13,0.1876764220084107,0.1899521927558717,OK
+Sand_pct,All,AOA complete inside fields,Cell-date centered pooled descriptive,5205,347,13,0.0070243123106305,0.0187126061257062,OK
+Sand_pct,All,AOA inside fields all dates,Parcel means,498,498,13,0.2592569379794043,0.2548120708942681,OK
+Sand_pct,All,AOA inside fields all dates,Cell-date centered pooled descriptive,7470,498,13,0.0281722452412035,0.0304433499771011,OK
+Sand_pct,All,Supervised fields only,Parcel means,395,395,8,0.2171461028760557,0.2171821133883752,OK
+Sand_pct,All,Supervised fields only,Cell-date centered pooled descriptive,5925,395,8,0.0377987660862798,0.0418934570271248,OK
+Sand_pct,Soybean,Primary all records,Parcel means,250,250,11,0.2085430303506328,0.1894211602140703,OK
+Sand_pct,Soybean,Primary all records,Cell-date centered pooled descriptive,3750,250,11,0.019248119060446,0.0324665654085159,OK
+Sand_pct,Soybean,AOA inside records,Parcel means,250,250,11,0.2338952668265671,0.2098837113301335,OK
+Sand_pct,Soybean,AOA inside records,Cell-date centered pooled descriptive,3682,250,11,0.0273220150910648,0.0340265394647377,OK
+Sand_pct,Soybean,AOA complete inside fields,Parcel means,208,208,11,0.1841580813129782,0.1765128100155887,OK
+Sand_pct,Soybean,AOA complete inside fields,Cell-date centered pooled descriptive,3120,208,11,0.0183453356907529,0.0285017947596528,OK
+Sand_pct,Soybean,AOA inside fields all dates,Parcel means,250,250,11,0.2085430303506328,0.1894211602140703,OK
+Sand_pct,Soybean,AOA inside fields all dates,Cell-date centered pooled descriptive,3750,250,11,0.019248119060446,0.0324665654085159,OK
+Sand_pct,Soybean,Supervised fields only,Parcel means,195,195,7,0.1269132547396748,0.1205499693312189,OK
+Sand_pct,Soybean,Supervised fields only,Cell-date centered pooled descriptive,2925,195,7,0.0218341087017224,0.0358507917464964,OK
+Sand_pct,Potato,Primary all records,Parcel means,250,250,11,0.3207757144397748,0.317970212531361,OK
+Sand_pct,Potato,Primary all records,Cell-date centered pooled descriptive,3750,250,11,0.0432391979426112,0.0381938817899979,OK
+Sand_pct,Potato,AOA inside records,Parcel means,248,248,11,0.354208928244288,0.3538041446208985,OK
+Sand_pct,Potato,AOA inside records,Cell-date centered pooled descriptive,3482,248,11,0.0500491505827764,0.0456498827540807,OK
+Sand_pct,Potato,AOA complete inside fields,Parcel means,139,139,11,0.2208201656879631,0.2248703019384438,OK
+Sand_pct,Potato,AOA complete inside fields,Cell-date centered pooled descriptive,2085,139,11,0.0185297254072883,0.0221241093887669,OK
+Sand_pct,Potato,AOA inside fields all dates,Parcel means,248,248,11,0.3189078670683923,0.3163955374979996,OK
+Sand_pct,Potato,AOA inside fields all dates,Cell-date centered pooled descriptive,3720,248,11,0.043083795350956,0.0379294964857088,OK
+Sand_pct,Potato,Supervised fields only,Parcel means,200,200,7,0.3050376704201417,0.299066184605819,OK
+Sand_pct,Potato,Supervised fields only,Cell-date centered pooled descriptive,3000,200,7,0.0552934178458881,0.0521833359422466,OK
+Clay_pct,All,Primary all records,Parcel means,500,500,13,-0.2744767279528579,-0.2816267676404376,OK
+Clay_pct,All,Primary all records,Cell-date centered pooled descriptive,7500,500,13,-0.027766208012272,-0.0252181572671783,OK
+Clay_pct,All,AOA inside records,Parcel means,498,498,13,-0.2832123596446442,-0.2899654490098898,OK
+Clay_pct,All,AOA inside records,Cell-date centered pooled descriptive,7164,498,13,-0.0293474230687653,-0.0265891220498305,OK
+Clay_pct,All,AOA complete inside fields,Parcel means,347,347,13,-0.2235619168977968,-0.237608071130325,OK
+Clay_pct,All,AOA complete inside fields,Cell-date centered pooled descriptive,5205,347,13,-0.0162470543008412,-0.0194201595821074,OK
+Clay_pct,All,AOA inside fields all dates,Parcel means,498,498,13,-0.268450264290751,-0.2765862161030238,OK
+Clay_pct,All,AOA inside fields all dates,Cell-date centered pooled descriptive,7470,498,13,-0.0265872605278963,-0.0242987011101824,OK
+Clay_pct,All,Supervised fields only,Parcel means,395,395,8,-0.2414367305322872,-0.2390157131945726,OK
+Clay_pct,All,Supervised fields only,Cell-date centered pooled descriptive,5925,395,8,-0.0327643106585176,-0.031856214570803,OK
+Clay_pct,Soybean,Primary all records,Parcel means,250,250,11,-0.241557681751209,-0.2599310861518333,OK
+Clay_pct,Soybean,Primary all records,Cell-date centered pooled descriptive,3750,250,11,-0.0010107333135097,-0.00624690998309,OK
+Clay_pct,Soybean,AOA inside records,Parcel means,250,250,11,-0.2574157956489717,-0.2812069792459197,OK
+Clay_pct,Soybean,AOA inside records,Cell-date centered pooled descriptive,3682,250,11,-0.0082355187635178,-0.009334576982966,OK
+Clay_pct,Soybean,AOA complete inside fields,Parcel means,208,208,11,-0.2474270465709765,-0.267236660236907,OK
+Clay_pct,Soybean,AOA complete inside fields,Cell-date centered pooled descriptive,3120,208,11,-0.004888599350938,-0.0035981419241249,OK
+Clay_pct,Soybean,AOA inside fields all dates,Parcel means,250,250,11,-0.241557681751209,-0.2599310861518333,OK
+Clay_pct,Soybean,AOA inside fields all dates,Cell-date centered pooled descriptive,3750,250,11,-0.0010107333135097,-0.00624690998309,OK
+Clay_pct,Soybean,Supervised fields only,Parcel means,195,195,7,-0.1807375130946097,-0.1867020452330379,OK
+Clay_pct,Soybean,Supervised fields only,Cell-date centered pooled descriptive,2925,195,7,-0.0003737892180804,-0.0059590169775529,OK
+Clay_pct,Potato,Primary all records,Parcel means,250,250,11,-0.3116433500429793,-0.3000327175701742,OK
+Clay_pct,Potato,Primary all records,Cell-date centered pooled descriptive,3750,250,11,-0.0460523234731801,-0.039337256307176,OK
+Clay_pct,Potato,AOA inside records,Parcel means,248,248,11,-0.3116823129787221,-0.2939657697211184,OK
+Clay_pct,Potato,AOA inside records,Cell-date centered pooled descriptive,3482,248,11,-0.0433578260707853,-0.0367400733258002,OK
+Clay_pct,Potato,AOA complete inside fields,Parcel means,139,139,11,-0.1915691001649137,-0.1813272501697253,OK
+Clay_pct,Potato,AOA complete inside fields,Cell-date centered pooled descriptive,2085,139,11,-0.0301078630268471,-0.0317772387596772,OK
+Clay_pct,Potato,AOA inside fields all dates,Parcel means,248,248,11,-0.3001642147717246,-0.2895422711683251,OK
+Clay_pct,Potato,AOA inside fields all dates,Cell-date centered pooled descriptive,3720,248,11,-0.0429863177921935,-0.0364787238383833,OK
+Clay_pct,Potato,Supervised fields only,Parcel means,200,200,7,-0.3032963128222513,-0.2905478786396414,OK
+Clay_pct,Potato,Supervised fields only,Cell-date centered pooled descriptive,3000,200,7,-0.0557266898139624,-0.0526061952639096,OK
+Silt_pct,All,Primary all records,Parcel means,500,500,13,-0.0350835681598638,-0.0239337510454872,OK
+Silt_pct,All,Primary all records,Cell-date centered pooled descriptive,7500,500,13,-0.0090582824047432,-0.0162857023284022,OK
+Silt_pct,All,AOA inside records,Parcel means,498,498,13,-0.0729291386142133,-0.0547146061168193,OK
+Silt_pct,All,AOA inside records,Cell-date centered pooled descriptive,7164,498,13,-0.0164377584795735,-0.0213539921243789,OK
+Silt_pct,All,AOA complete inside fields,Parcel means,347,347,13,0.0260241201014992,0.0291904346649705,OK
+Silt_pct,All,AOA complete inside fields,Cell-date centered pooled descriptive,5205,347,13,0.0087699665124312,-0.0055308706864637,OK
+Silt_pct,All,AOA inside fields all dates,Parcel means,498,498,13,-0.0423039396696265,-0.0304574759606758,OK
+Silt_pct,All,AOA inside fields all dates,Cell-date centered pooled descriptive,7470,498,13,-0.0111022931501608,-0.0182713185355313,OK
+Silt_pct,All,Supervised fields only,Parcel means,395,395,8,0.00471707144654,-0.0139877841032742,OK
+Silt_pct,All,Supervised fields only,Cell-date centered pooled descriptive,5925,395,8,-0.018734638690597,-0.0282893187903012,OK
+Silt_pct,Soybean,Primary all records,Parcel means,250,250,11,0.0198848615735068,0.0594788030203599,OK
+Silt_pct,Soybean,Primary all records,Cell-date centered pooled descriptive,3750,250,11,-0.0303812833224358,-0.0343112147785671,OK
+Silt_pct,Soybean,AOA inside records,Parcel means,250,250,11,0.0012905960293318,0.0525958663211738,OK
+Silt_pct,Soybean,AOA inside records,Cell-date centered pooled descriptive,3682,250,11,-0.0340619794611793,-0.0332401915659628,OK
+Silt_pct,Soybean,AOA complete inside fields,Parcel means,208,208,11,0.0867590849861803,0.0931202622251377,OK
+Silt_pct,Soybean,AOA complete inside fields,Cell-date centered pooled descriptive,3120,208,11,-0.0241575208249838,-0.0214658883339378,OK
+Silt_pct,Soybean,AOA inside fields all dates,Parcel means,250,250,11,0.0198848615735068,0.0594788030203599,OK
+Silt_pct,Soybean,AOA inside fields all dates,Cell-date centered pooled descriptive,3750,250,11,-0.0303812833224358,-0.0343112147785671,OK
+Silt_pct,Soybean,Supervised fields only,Parcel means,195,195,7,0.0770500597779944,0.0724474198056685,OK
+Silt_pct,Soybean,Supervised fields only,Cell-date centered pooled descriptive,2925,195,7,-0.0343613338530018,-0.0417592847241725,OK
+Silt_pct,Potato,Primary all records,Parcel means,250,250,11,-0.0992956282311183,-0.1089705533414075,OK
+Silt_pct,Potato,Primary all records,Cell-date centered pooled descriptive,3750,250,11,-0.0093736364471679,-0.0219530632527411,OK
+Silt_pct,Potato,AOA inside records,Parcel means,248,248,11,-0.1574516049430346,-0.1668825972012271,OK
+Silt_pct,Potato,AOA inside records,Cell-date centered pooled descriptive,3482,248,11,-0.0249059422231281,-0.0356153620144425,OK
+Silt_pct,Potato,AOA complete inside fields,Parcel means,139,139,11,-0.0926485326143263,-0.0872494992503422,OK
+Silt_pct,Potato,AOA complete inside fields,Cell-date centered pooled descriptive,2085,139,11,0.009905846128046,-0.0164342132853519,OK
+Silt_pct,Potato,AOA inside fields all dates,Parcel means,248,248,11,-0.1150483280610276,-0.1214567413558262,OK
+Silt_pct,Potato,AOA inside fields all dates,Cell-date centered pooled descriptive,3720,248,11,-0.0138118787581985,-0.0269434266834399,OK
+Silt_pct,Potato,Supervised fields only,Parcel means,200,200,7,-0.0722834758597239,-0.0970096303961298,OK
+Silt_pct,Potato,Supervised fields only,Cell-date centered pooled descriptive,3000,200,7,-0.0172700628869704,-0.0273394696271012,OK
+SOC_g_kg,All,Primary all records,Parcel means,499,499,13,-0.1881986985542566,-0.0761112064964632,OK
+SOC_g_kg,All,Primary all records,Cell-date centered pooled descriptive,7485,499,13,-0.0236930708939642,-0.0301506483532599,OK
+SOC_g_kg,All,AOA inside records,Parcel means,497,497,13,-0.2054252294576312,-0.1133248568155386,OK
+SOC_g_kg,All,AOA inside records,Cell-date centered pooled descriptive,7150,497,13,-0.0259525973068819,-0.0311774967233848,OK
+SOC_g_kg,All,AOA complete inside fields,Parcel means,347,347,13,-0.161547049936344,-0.0851720193271306,OK
+SOC_g_kg,All,AOA complete inside fields,Cell-date centered pooled descriptive,5205,347,13,-0.0072156246241762,-0.0226171973634762,OK
+SOC_g_kg,All,AOA inside fields all dates,Parcel means,497,497,13,-0.1876450995416825,-0.0753204536853811,OK
+SOC_g_kg,All,AOA inside fields all dates,Cell-date centered pooled descriptive,7455,497,13,-0.023626440511911,-0.0295251089886279,OK
+SOC_g_kg,All,Supervised fields only,Parcel means,394,394,8,-0.1755335243796392,-0.0868533466883173,OK
+SOC_g_kg,All,Supervised fields only,Cell-date centered pooled descriptive,5910,394,8,-0.0245604099990166,-0.0275387381467492,OK
+SOC_g_kg,All,Include POT_61,Parcel means,500,500,13,-0.1866106240123637,-0.0753241514981386,OK
+SOC_g_kg,All,Include POT_61,Cell-date centered pooled descriptive,7500,500,13,-0.0232704845180926,-0.0298373241669164,OK
+SOC_g_kg,Soybean,Primary all records,Parcel means,250,250,11,-0.1915832661343599,-0.1496034357895485,OK
+SOC_g_kg,Soybean,Primary all records,Cell-date centered pooled descriptive,3750,250,11,-0.0125420874608149,-0.0189771823037517,OK
+SOC_g_kg,Soybean,AOA inside records,Parcel means,250,250,11,-0.2098270785839601,-0.1654886606526881,OK
+SOC_g_kg,Soybean,AOA inside records,Cell-date centered pooled descriptive,3682,250,11,-0.0150230021401806,-0.0198169720613764,OK
+SOC_g_kg,Soybean,AOA complete inside fields,Parcel means,208,208,11,-0.1945286072502201,-0.110500354053284,OK
+SOC_g_kg,Soybean,AOA complete inside fields,Cell-date centered pooled descriptive,3120,208,11,-0.0153351238353342,-0.0216654229861153,OK
+SOC_g_kg,Soybean,AOA inside fields all dates,Parcel means,250,250,11,-0.1915832661343599,-0.1496034357895485,OK
+SOC_g_kg,Soybean,AOA inside fields all dates,Cell-date centered pooled descriptive,3750,250,11,-0.0125420874608149,-0.0189771823037517,OK
+SOC_g_kg,Soybean,Supervised fields only,Parcel means,195,195,7,-0.1750932130971479,-0.1371945446514034,OK
+SOC_g_kg,Soybean,Supervised fields only,Cell-date centered pooled descriptive,2925,195,7,-0.0102834270493338,-0.010305953940052,OK
+SOC_g_kg,Soybean,Include POT_61,Parcel means,250,250,11,-0.1915832661343599,-0.1496034357895485,OK
+SOC_g_kg,Soybean,Include POT_61,Cell-date centered pooled descriptive,3750,250,11,-0.0125420874608149,-0.0189771823037517,OK
+SOC_g_kg,Potato,Primary all records,Parcel means,249,249,11,-0.1810918060197797,0.0121318141134791,OK
+SOC_g_kg,Potato,Primary all records,Cell-date centered pooled descriptive,3735,249,11,-0.0355124796701888,-0.0397382563580283,OK
+SOC_g_kg,Potato,AOA inside records,Parcel means,247,247,11,-0.1964652788658976,-0.0472629025838593,OK
+SOC_g_kg,Potato,AOA inside records,Cell-date centered pooled descriptive,3468,247,11,-0.0369391444305445,-0.03908427069657,OK
+SOC_g_kg,Potato,AOA complete inside fields,Parcel means,139,139,11,-0.1020624087947685,-0.0286989724679519,OK
+SOC_g_kg,Potato,AOA complete inside fields,Cell-date centered pooled descriptive,2085,139,11,-0.0023160928133798,-0.0264778368010161,OK
+SOC_g_kg,Potato,AOA inside fields all dates,Parcel means,247,247,11,-0.1801940627597255,0.0142294384973831,OK
+SOC_g_kg,Potato,AOA inside fields all dates,Cell-date centered pooled descriptive,3705,247,11,-0.0354097299086013,-0.0382886510087002,OK
+SOC_g_kg,Potato,Supervised fields only,Parcel means,199,199,7,-0.1728389033987477,-0.0196704935371296,OK
+SOC_g_kg,Potato,Supervised fields only,Cell-date centered pooled descriptive,2985,199,7,-0.039061762553794,-0.0437070909452406,OK
+SOC_g_kg,Potato,Include POT_61,Parcel means,250,250,11,-0.1780255805077525,0.0126930024516656,OK
+SOC_g_kg,Potato,Include POT_61,Cell-date centered pooled descriptive,3750,250,11,-0.0345692102072909,-0.039145894475537,OK
+Bulk_Density_g_cm3,All,Primary all records,Parcel means,499,499,13,-0.0326806715111956,-0.0627719573731634,OK
+Bulk_Density_g_cm3,All,Primary all records,Cell-date centered pooled descriptive,7485,499,13,0.0214903894156791,0.0247151513467245,OK
+Bulk_Density_g_cm3,All,AOA inside records,Parcel means,497,497,13,-0.0023505050012232,-0.0264789661647887,OK
+Bulk_Density_g_cm3,All,AOA inside records,Cell-date centered pooled descriptive,7150,497,13,0.0275261689111746,0.0268094161040599,OK
+Bulk_Density_g_cm3,All,AOA complete inside fields,Parcel means,347,347,13,-0.0314781450868835,-0.0377109892557208,OK
+Bulk_Density_g_cm3,All,AOA complete inside fields,Cell-date centered pooled descriptive,5205,347,13,0.0239724224939832,0.0310636393839988,OK
+Bulk_Density_g_cm3,All,AOA inside fields all dates,Parcel means,497,497,13,-0.0301320848972965,-0.0586763341138487,OK
+Bulk_Density_g_cm3,All,AOA inside fields all dates,Cell-date centered pooled descriptive,7455,497,13,0.0212719129746186,0.0245442876011813,OK
+Bulk_Density_g_cm3,All,Supervised fields only,Parcel means,394,394,8,0.002398299606612,-0.019469449109657,OK
+Bulk_Density_g_cm3,All,Supervised fields only,Cell-date centered pooled descriptive,5910,394,8,0.0208891127354496,0.0230480043042553,OK
+Bulk_Density_g_cm3,All,Include POT_61,Parcel means,500,500,13,-0.0329755070258084,-0.06320243002406,OK
+Bulk_Density_g_cm3,All,Include POT_61,Cell-date centered pooled descriptive,7500,500,13,0.0211697135914433,0.0242462240624458,OK
+Bulk_Density_g_cm3,Soybean,Primary all records,Parcel means,250,250,11,-0.0396769061213324,-0.0306167275070245,OK
+Bulk_Density_g_cm3,Soybean,Primary all records,Cell-date centered pooled descriptive,3750,250,11,0.0212641952708573,0.0295056242585723,OK
+Bulk_Density_g_cm3,Soybean,AOA inside records,Parcel means,250,250,11,-0.0314500877101487,-0.0208451617415847,OK
+Bulk_Density_g_cm3,Soybean,AOA inside records,Cell-date centered pooled descriptive,3682,250,11,0.0253217590714211,0.0292287892157947,OK
+Bulk_Density_g_cm3,Soybean,AOA complete inside fields,Parcel means,208,208,11,-0.0677627499756769,-0.0379696765884605,OK
+Bulk_Density_g_cm3,Soybean,AOA complete inside fields,Cell-date centered pooled descriptive,3120,208,11,0.0183447227269366,0.0337854404843617,OK
+Bulk_Density_g_cm3,Soybean,AOA inside fields all dates,Parcel means,250,250,11,-0.0396769061213324,-0.0306167275070245,OK
+Bulk_Density_g_cm3,Soybean,AOA inside fields all dates,Cell-date centered pooled descriptive,3750,250,11,0.0212641952708573,0.0295056242585723,OK
+Bulk_Density_g_cm3,Soybean,Supervised fields only,Parcel means,195,195,7,0.0041099314114535,0.0225761467078338,OK
+Bulk_Density_g_cm3,Soybean,Supervised fields only,Cell-date centered pooled descriptive,2925,195,7,0.0187591384625293,0.0278739453197492,OK
+Bulk_Density_g_cm3,Soybean,Include POT_61,Parcel means,250,250,11,-0.0396769061213324,-0.0306167275070245,OK
+Bulk_Density_g_cm3,Soybean,Include POT_61,Cell-date centered pooled descriptive,3750,250,11,0.0212641952708573,0.0295056242585723,OK
+Bulk_Density_g_cm3,Potato,Primary all records,Parcel means,249,249,11,-0.0316632141892669,-0.1006345833764055,OK
+Bulk_Density_g_cm3,Potato,Primary all records,Cell-date centered pooled descriptive,3735,249,11,0.015797786095386,0.0198345985567789,OK
+Bulk_Density_g_cm3,Potato,AOA inside records,Parcel means,247,247,11,0.0179339967621718,-0.0364499491001925,OK
+Bulk_Density_g_cm3,Potato,AOA inside records,Cell-date centered pooled descriptive,3468,247,11,0.0212824106643494,0.0223429266911889,OK
+Bulk_Density_g_cm3,Potato,AOA complete inside fields,Parcel means,139,139,11,0.0125011813670386,-0.0385403548050363,OK
+Bulk_Density_g_cm3,Potato,AOA complete inside fields,Cell-date centered pooled descriptive,2085,139,11,0.0208287735691884,0.0305344201108522,OK
+Bulk_Density_g_cm3,Potato,AOA inside fields all dates,Parcel means,247,247,11,-0.0261887117373391,-0.09151930440187,OK
+Bulk_Density_g_cm3,Potato,AOA inside fields all dates,Cell-date centered pooled descriptive,3705,247,11,0.0157200433064075,0.0188872362857511,OK
+Bulk_Density_g_cm3,Potato,Supervised fields only,Parcel means,199,199,7,0.0025813816108309,-0.0616531472034388,OK
+Bulk_Density_g_cm3,Potato,Supervised fields only,Cell-date centered pooled descriptive,2985,199,7,0.0255269142772389,0.028834565976164,OK
+Bulk_Density_g_cm3,Potato,Include POT_61,Parcel means,250,250,11,-0.031963958513572,-0.1003411775037279,OK
+Bulk_Density_g_cm3,Potato,Include POT_61,Cell-date centered pooled descriptive,3750,250,11,0.0151994403643286,0.0189998129040999,OK

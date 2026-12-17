@@ -1,0 +1,4 @@
+Scheme,Outer_Folds,Minimum_Training_Groups,Maximum_Training_Groups,Minimum_Testing_Groups,Maximum_Testing_Groups,Total_Test_Records,Maximum_Shared_Native_Observations,Maximum_Shared_FieldDate_Records,Maximum_Shared_Fields,Maximum_Shared_Cells,Maximum_Shared_S1_Dates,Passed_Outer_Folds,Inner_Folds,Passed_Inner_Folds,Maximum_Outer_Test_Overlap
+LOCO,8,99,100,14,15,5616,0,0,0,0,15,8,32,32,0
+LODO,15,106,112,2,8,5616,0,0,395,8,0,15,60,60,0
+Nested_CV,5,91,92,22,23,5616,0,0,395,8,13,5,20,20,0
